@@ -1,0 +1,1 @@
+I suggest to share figma(readonly) as was mentioned in https://github.com/vkh-cr/av-app/issues/1 here so everyone can see it.
